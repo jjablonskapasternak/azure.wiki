@@ -1,4 +1,4 @@
-![](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/media/overview/scope-levels.png)[blob styczen](https://portal.azure.com/#blade/Microsoft_Azure_Storage/ContainerMenuBlade/overview/storageAccountId/%2Fsubscriptions%2Faa185243-3aa2-4bf8-b414-6d9b0371c417%2Fresourcegroups%2F24012021%2Fproviders%2FMicrosoft.Storage%2FstorageAccounts%2Fjoanna31012021/path/styczen1/etag/%220x8D8C5D91A0BEACF%22/defaultEncryptionScope/%24account-encryption-key/denyEncryptionScopeOverride//defaultId//publicAccessVal/None)
+[blob styczen](https://portal.azure.com/#blade/Microsoft_Azure_Storage/ContainerMenuBlade/overview/storageAccountId/%2Fsubscriptions%2Faa185243-3aa2-4bf8-b414-6d9b0371c417%2Fresourcegroups%2F24012021%2Fproviders%2FMicrosoft.Storage%2FstorageAccounts%2Fjoanna31012021/path/styczen1/etag/%220x8D8C5D91A0BEACF%22/defaultEncryptionScope/%24account-encryption-key/denyEncryptionScopeOverride//defaultId//publicAccessVal/None)
 
 
 
