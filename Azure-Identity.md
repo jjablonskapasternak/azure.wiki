@@ -37,6 +37,15 @@ Azure Resource Manager is the deployment and management service for Azure. It pr
 ![](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/media/overview/consistent-management-layer.png)
 
 
+
+
+
 ![](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/media/overview/scope-levels.png)
+
+
+
+
+
+
 
 
