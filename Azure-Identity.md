@@ -44,6 +44,33 @@ Azure Resource Manager is the deployment and management service for Azure. It pr
 
 
 
+Create a tennant [manual](https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/active-directory-access-create-new-tenant)
+
+**Azure AD architecture**
+Azure AD's geographically distributed architecture combines extensive monitoring, automated rerouting, failover, and recovery capabilities, which deliver company-wide availability and performance to customers.
+
+
+Service architecture design
+Scalability
+Continuous availability
+Datacenters
+Service architecture design
+
+The most common way to build an accessible and usable, data-rich system is through independent building blocks or scale units. For the Azure AD data tier, scale units are called partitions.
+
+The data tier has several front-end services that provide read-write capability. The diagram below shows how the components of a single-directory partition are delivered throughout geographically distributed datacenters.
+
+![](https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/media/active-directory-architecture/active-directory-architecture.png)
+
+
+Primary replica
+The primary replica receives all writes for the partition it belongs to. Any write operation is immediately replicated to a secondary replica in a different datacenter before returning success to the caller, thus ensuring geo-redundant durability of writes.
+
+Secondary replicas
+All directory reads are serviced from secondary replicas, which are at datacenters that are physically located across different geographies. There are many secondary replicas, as data is replicated asynchronously. Directory reads, such as authentication requests, are serviced from datacenters that are close to customers. The secondary replicas are responsible for read scalability.
+
+
+
 
 
 
