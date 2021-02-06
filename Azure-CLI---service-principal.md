@@ -17,3 +17,4 @@ az ad sp create-for-rbac --name [APP_NAME] --password 11.3O71nl-ksjNdI24rKu41ygL
 
 ![](https://github.com/jjablonskapasternak/azure/blob/main/appid.png)
 
+https://docs.microsoft.com/en-us/cli/azure/ad/sp?view=azure-cli-latest#az_ad_sp_create_for_rbac
