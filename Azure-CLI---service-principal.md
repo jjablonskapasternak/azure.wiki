@@ -14,3 +14,4 @@ jedyna interaktywna metoda pozwalajaca na skryptowanie
 
 #### Create a Service Principal :
 az ad sp create-for-rbac --name [APP_NAME] --password 11.3O71nl-ksjNdI24rKu41ygL.3G_9XJu
+
