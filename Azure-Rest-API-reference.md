@@ -35,3 +35,6 @@ Sign in to the Azure portal. Use the account you'll use to manage your applicati
 Check the upper-right corner. If you have a tenant, you'll automatically be signed in. You see the tenant name directly under your account name.
 Hover over your account name to see your name, email address, directory or tenant ID (a GUID), and domain.
 If your account is associated with multiple tenants, you can select your account name to open a menu where you can switch between tenants. Each tenant has its own tenant ID.
+
+
+GET https://management.azure.com/subscriptions/{subscriptionId}/resourcegroups?api-version=2020-06-01
