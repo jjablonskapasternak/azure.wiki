@@ -18,13 +18,14 @@ initiate automated responses by using Action Groups
 * manage access keys
 * implement Azure storage replication
 * implement Azure storage account failover
-**Implement VMs for Windows and Linux**
+Implement VMs for Windows and Linux
 *  configure High Availability
 *  configure storage for VMs
 *  select virtual machine size
 *  implement Azure Dedicated Hosts
 *  deploy and configure scale sets
 *  configure Azure Disk Encryption
+
 Automate deployment and configuration of resources
 * save a deployment as an Azure Resource Manager template
 * modify Azure Resource Manager template
@@ -33,9 +34,11 @@ Automate deployment and configuration of resources
 * deploy from a template
 * manage a template library
 * create and execute an automation runbook
+
 Implement virtual networking
 * implement VNet to VNet connections
 * implement VNet peering
+
 Implement Azure Active Directory
 * add custom domains
 * configure Azure AD Identity Protection
