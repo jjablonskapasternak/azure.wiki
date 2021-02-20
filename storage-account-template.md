@@ -1,0 +1,1 @@
+[https://docs.microsoft.com/pl-pl/azure/azure-resource-manager/templates/quickstart-create-templates-use-the-portal#edit-and-deploy-the-template](https://docs.microsoft.com/pl-pl/azure/azure-resource-manager/templates/quickstart-create-templates-use-the-portal#edit-and-deploy-the-template)
