@@ -1,0 +1,1 @@
+![process](https://docs.microsoft.com/en-us/azure/architecture/example-scenario/apps/media/architecture-devops-dotnet-webapp.svg)
